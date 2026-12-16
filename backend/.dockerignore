@@ -1,0 +1,37 @@
+# Виртуальные окружения
+venv
+.venv
+env
+
+# Git
+.git
+.gitignore
+
+# Локальная база данных (тестовые данные не должны попасть в образ)
+db.sqlite3
+
+# Python-кэш и артефакты сборки
+__pycache__
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info
+.pytest_cache
+.mypy_cache
+.ruff_cache
+
+# Файлы IDE
+.idea
+.vscode
+*.swp
+*.swo
+
+# Переменные окружения и секреты
+.env
+.env.*
+!.env.example
+
+# Логи и временные файлы
+*.log
+.DS_Store
+Thumbs.db

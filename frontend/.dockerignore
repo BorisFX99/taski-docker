@@ -1,0 +1,28 @@
+# Зависимости (ставятся заново через npm install)
+node_modules
+
+# Результат сборки (создаётся внутри образа через npm run build)
+build
+dist
+
+# Git
+.git
+.gitignore
+
+# Переменные окружения и секреты
+.env
+.env.*
+!.env.example
+
+# Логи и временные файлы
+*.log
+npm-debug.log*
+
+# Файлы IDE
+.idea
+.vscode
+*.swp
+
+# ОС-мусор
+.DS_Store
+Thumbs.db
